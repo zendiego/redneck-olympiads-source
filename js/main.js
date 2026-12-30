@@ -55,7 +55,7 @@ function games(list) { run = { list, i: 0, pts: {}, med: {}, foes: foes() }; [SA
 const form = (c, e, r = Math.random) => clamp(LV[SAVE.lvl][1] + (c[e.stat] - 3) * .05 + (r() + r() + r() - 1.5) * .34);
 function begin() {
   const e = run.list[run.i]; if (home) { drop(home.s); home = null; } cam.clearViewOffset(); timers = []; side = false; paused = false; hud.wipe(); clear();
-  const G = { me: who(SAVE.me), foes: run.foes.map(who), lvl: SAVE.lvl, after, hud, sfx, form: (c, r) => form(c, e, r), /* a stat as -1 .. 1 */ stat: k => (who(SAVE.me)[k] - 3) / 2, over: false,
+  const G = { me: who(SAVE.me), foes: run.foes.map(who), lvl: SAVE.lvl, one: !!run.one, after, hud, sfx, form: (c, r) => form(c, e, r), /* a stat as -1 .. 1 */ stat: k => (who(SAVE.me)[k] - 3) / 2, over: false,
     count(f) { ['3', '2', '1'].forEach((n, i) => after(i * .62, () => { hud.pop(n, '', .58); sfx('count'); })); after(1.86, () => { hud.pop('GIT!', 'good', .7); sfx('go'); f(); }); },
     finish(v, o = {}) { if (G.over) return; G.over = true; after(o.wait == null ? 1.3 : o.wait, () => result(e, v, o)); } };
   act = e.make(G); act.G = G; act.live = false; listen(uiKeys); snd.level(.32); snd.play(e.song === 'barn' ? 'porch' : e.song);
