@@ -251,3 +251,5 @@ body.turn{position:fixed;top:0;right:auto;bottom:auto;transform:rotate(90deg);tr
 .touch.tall .cmtr.ynk .cdl{left:50%;width:calc(var(--u)*108);top:calc(var(--u)*86)}.touch.tall .cfar{top:43%;padding:calc(var(--u)*4) calc(var(--u)*6)}.touch.tall .cfar i{font-size:calc(var(--u)*9);font-weight:700}
 .touch.tall .cfar b{display:none}.touch.tall .cfar.back{top:64.5%;padding:calc(var(--u)*2) calc(var(--u)*6)}
 body:not(.tall) .cfar{top:25%;padding:calc(var(--u)*3) calc(var(--u)*6)}body:not(.tall) .cfar b{display:none}body:not(.tall) .cfar i{font-size:calc(var(--u)*8);font-weight:700}
+.cstr{position:absolute;left:0;top:0;width:calc(var(--u)*34);height:calc(var(--u)*6);background:#141a3c;border:calc(var(--u)*1.2) solid #141a3c;border-radius:calc(var(--u)*4);overflow:hidden;pointer-events:none}.cstr i{display:block;height:100%;border-radius:calc(var(--u)*3);transition:width .25s,background .25s}
+.touch .ccard.off{opacity:.4}
