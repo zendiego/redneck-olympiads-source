@@ -250,3 +250,4 @@ body.turn{position:fixed;top:0;right:auto;bottom:auto;transform:rotate(90deg);tr
 .touch.tall .ccards{left:calc(var(--u)*6);right:calc(var(--u)*6);bottom:calc(var(--u)*72)}.touch.tall .ccard svg{width:calc(var(--u)*36);height:calc(var(--u)*32)}
 .touch.tall .cmtr.ynk .cdl{left:50%;width:calc(var(--u)*108);top:calc(var(--u)*86)}.touch.tall .cfar{top:43%;padding:calc(var(--u)*4) calc(var(--u)*6)}.touch.tall .cfar i{font-size:calc(var(--u)*9);font-weight:700}
 .touch.tall .cfar b{display:none}.touch.tall .cfar.back{top:64.5%;padding:calc(var(--u)*2) calc(var(--u)*6)}
+body:not(.tall) .cfar{top:25%;padding:calc(var(--u)*3) calc(var(--u)*6)}body:not(.tall) .cfar b{display:none}body:not(.tall) .cfar i{font-size:calc(var(--u)*8);font-weight:700}
