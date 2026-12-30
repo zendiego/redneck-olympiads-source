@@ -1,5 +1,5 @@
 /* The stage: one renderer, one camera, one sun; and the buttons. */
-import { T, clamp, lerp } from './geo.js';
+import { T, clamp, lerp } from './geo.js'; import { win } from './screen.js';
 
 export const touch = matchMedia('(pointer: coarse)').matches || 'ontouchstart' in window;
 export const canvas = document.getElementById('gl');
@@ -21,7 +21,7 @@ export function stage(o = {}) {
 export function drop(s) { if (!s) return; s.traverse(o => { if (o.isMesh) { o.geometry.dispose(); if (o.material.map) { o.material.map.dispose(); o.material.dispose(); } } if (o.isInstancedMesh) o.dispose(); if (o.isSkinnedMesh) o.skeleton.dispose(); if (o.isLight && o.shadow) o.shadow.dispose(); }); }
 
 export function size() {
-  const w = innerWidth, h = innerHeight; view.w = w; view.h = h; view.tall = h > w * 1.05; view.u = view.tall ? Math.min(w / 200, h / 400) : Math.min(w / 384, h / 206);
+  const { w, h } = win(); view.w = w; view.h = h; view.tall = h > w * 1.05; view.u = view.tall ? Math.min(w / 200, h / 400) : Math.min(w / 384, h / 206);
   document.documentElement.style.setProperty('--u', view.u + 'px'); document.body.classList.toggle('tall', view.tall);
   rend.setPixelRatio(Math.min(devicePixelRatio || 1, touch ? 1.75 : 2) * view.q); rend.setSize(w, h, false); lens(view.fov);
 }
