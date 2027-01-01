@@ -1,8 +1,8 @@
-# Holler Games
+# Mini-Game Playground: source
 
 A comedy sports game: the big international multi-sport games, held in a farm valley called Possum Hollow. 54 events, for phone or computer.
 
-Play: https://zendiego.github.io/redneck-olympiads/
+Play: https://zendiego.github.io/mini-game-playground/ (the playable copy lives in the mini-game-playground repository; the files here are an older copy)
 
 Plain ES modules and three.js, no build step. To run a copy, open this folder through any web server.
 
